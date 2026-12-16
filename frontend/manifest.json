@@ -1,0 +1,15 @@
+{
+    "name": "Arogya-Indic - Vernacular Clinical Triage",
+    "short_name": "Arogya-Indic",
+    "description": "Offline-first, data-sovereign clinical triage system for Indian PHCs and ASHA workers",
+    "start_url": "./index.html?source=pwa",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#F5F7FA",
+    "theme_color": "#2C3E50",
+    "icons": [
+        {
+            "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMSIgaGVpZ2h0PSIxIiB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgZmlsbD0icmVkIiBjbGFzcz0icmVkIiB3aWR0aD0iMSIgeD0iMCIgcnk9IjEiIGZpbGw9InJlZCIgc3Ryb2tlPSJ3aGl0ZSIvPjxnIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxIiBmaWxsPSJibGFjayIgc3Ryb2tlLWZpbGw9ImJyYiBmaWxsPSJ5ZWxsb3ciIGRmPSIjZjBiMzEiIHN0cm9rZS1vcGFuc2l0ZT0iQXJpYWwsIENvbW1hbmQgQnl0ZXMgQXJ0aWZhY3RzIj48cmVjdCB3aWR0aD0iMSIgaGVpZ2h0PSIyIiBmaWxsPSJ3aGl0ZSIwMiAzMiIvPjwvc3ZnPg=="
+        }
+    ]
+}

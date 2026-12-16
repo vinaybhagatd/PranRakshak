@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arogya-Indic - Vernacular Clinical Triage</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Arogya-Indic</h1>
+        <p>Vernacular Rural Clinical Triage System</p>
+    </header>
+
+    <main>
+        <section id="intake-form" class="active">
+            <h2>Patient Intake</h2>
+
+            <form id="triage-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" name="age" min="0" max="120" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="language">Language</label>
+                        <select id="language" name="language" required>
+                            <option value="en">English</option>
+                            <option value="mr">Marathi</option>
+                            <option value="hi">Hindi</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="free-text">Symptom Description ( vernacular or English )</label>
+                        <textarea id="free-text" name="free-text" rows="3" placeholder="e.g., bुखार व खांसी, fever and cough, ..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Vitals</label>
+                        <div class="vitals-row">
+                            <div>
+                                <label>SpO2 %</label>
+                                <input type="number" id="spo2" name="spo2" min="70" max="100" step="0.1">
+                            </div>
+                            <div>
+                                <label>RR breaths/min</label>
+                                <input type="number" id="respiratory-rate" name="respiratory-rate" min="5" max="60">
+                            </div>
+                        </div>
+                        <div class="vitals-row">
+                            <div>
+                                <label>Fever duration (hours)</label>
+                                <input type="number" id="fever-duration" name="fever-duration" min="0">
+                            </div>
+                            <div>
+                                <label>Consciousness</label>
+                                <select id="consciousness" name="consciousness">
+                                    <option value="alert">Alert</option>
+                                    <option value="lethargic">Lethargic</option>
+                                    <option value="unconscious">Unconscious</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label>Convulsions</label>
+                            <input type="checkbox" id="convulsions" name="convulsions">
+                            <label for="convulsions">Yes</label>
+                        </div>
+                        <div>
+                            <label>Chest Pain</label>
+                            <input type="checkbox" id="chest-pain" name="chest-pain">
+                            <label for="chest-pain">Yes</label>
+                        </div>
+                        <div>
+                            <label>Obstetric Bleeding</label>
+                            <input type="checkbox" id="obstetric-bleeding" name="obstetric-bleeding">
+                            <label for="obstetric-bleeding">Yes</label>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Get Triage Result</button>
+            </form>
+        </section>
+
+        <section id="result" class="hidden">
+            <h2>Triage Result</h2>
+            <div id="triage-card" class="card green"></div>
+            <div id="result-details"></div>
+            <button id="new-assessment" class="btn">New Assessment</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Clinical Decision Support Only — Verify with PHC Medical Officer</p>
+        <p>Offline-capable: Data cached in IndexedDB. No external PII leakage.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

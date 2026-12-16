@@ -1,0 +1,35 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: qdrant
+    restart: unless-stopped
+    ports:
+      - "6333:6333"  # HTTP API
+      - "6334:6334"  # gRPC
+    environment:
+      - QDRANT__PERSISTENCE__Persistence__BasePath=/qdrant/data
+    volumes:
+      - qdrant_data:/qdrant/data
+
+  param2-embedding:
+    image: bharatgenai/vllm-openai-param2-embedding:v0.35.0
+    container_name: param2-embedding
+    restart: unless-stopped
+    ports:
+      - "8000:8000"  # OpenAI-compatible /v1/embeddings API
+    environment:
+      - MODEL_NAME=bharatgen/Param2-Embedding-1.4B
+      - EMBEDDING_DIM=512  # Matryoshka truncated dimension
+      - TRUST_REMOTE_CODE=true
+      - TORCH_DTYPE=float16  # FP16 for edge/GPU memory optimization
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+volumes:
+  qdrant_data:
+    driver: local

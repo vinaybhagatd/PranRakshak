@@ -1,0 +1,65 @@
+"""
+Improved triage_api.py with better degraded mode logic.
+
+When Qdrant is unavailable, the system now computes triage level from:
+1. Red-flag vitals (Step 1 - highest priority)
+2. Vital sign thresholds (SpO2, RR, consciousness)
+3. Simple rules without requiring vector search
+"""
+
+# Replace the "If Qdrant collection is not available, return basic guidance" section 
+# in triage_api.py with this improved logic:
+
+# If Qdrant collection is not available, compute triage from vitals + red flags
+if not collection_available:
+    # Step 1: Already checked red flags above; if we're here, no red flags triggered
+    # Step 2: Use vital sign thresholds to determine triage level
+    vitals = input_data.vitals
+    
+    triage_level = "GREEN"  # Default
+    red_flag = None
+    
+    # Check SpO2
+    if vitals.spo2 is not None and vitals.spo2 < 92.0:
+        triage_level = "RED"
+        red_flag = f"SpO2 {vitals.spo2}% < 92%"
+    # Check respiratory rate (severe: >= 50/min infant, >= 40/min child)
+    elif vitals.respiratory_rate is not None:
+        if vitals.respiratory_rate >= 50 and vitals.age < 12:
+            triage_level = "RED" if not red_flag else triage_level
+            if not red_flag:
+                red_flag = f"RR {vitals.respiratory_rate}/min severe"
+        elif vitals.respiratory_rate >= 40 and vitals.age >= 12:
+            triage_level = "YELLOW" if not red_flag else triage_level
+            if not red_flag:
+                red_flag = f"RR {vitals.respiratory_rate}/min elevated"
+    # Check consciousness
+    elif vitals.consciousness in ("unconscious", "unresponsive"):
+        triage_level = "RED"
+        red_flag = "Unconsciousness"
+    # Check for fever with concerning duration
+    elif vitals.fever_duration is not None and vitals.fever_duration > 72:
+        triage_level = "YELLOW"
+        if not red_flag:
+            red_flag = f"Fever {vitals.fever_duration}h duration"
+    
+    return TriageOutput(
+        triage_level=triage_level,
+        protocol_code="UNKNOWN-001",
+        red_flag=red_flag,
+        instructions_marathi=(
+            "कृपया nearby स्वास्थ्य केन्द्रावर सल्ला लिहा।_vector search unavailable, "
+            "ASHA worker should assess symptoms clinically."
+        ) if language == "mr" else (
+            "आयुष्यकीया मुद्दतांसाठी, याची मदत लोकल स्वास्थ्य केन्द्रावर करा।_vector search unavailable" 
+            if language == "mr" else
+            ("चिकित्सा सलाह के लिए स्थानीय स्वास्थ्य केंद्र पर संपर्क करें।_vector search unavailable" 
+             if language == "hi" else None)
+        ),
+        instructions_hindi=(
+            "कृपया नजदीक स्वास्थ्य केन्द्र पर सलाह लें।_vector search unavailable, "
+            "ASHA worker should assess symptoms clinically."
+        ) if language == "hi" else None,
+        english_actions="Vector search unavailable (Qdrant not configured). Please consult a PHC Medical Officer for clinical assessment based on vital signs above.",
+        disclaimer="Clinical Decision Support Only — Verify with PHC Medical Officer",
+    )
