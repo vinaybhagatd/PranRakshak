@@ -292,7 +292,7 @@ def ingest_protocols(collection_name: str = "vernacular_triage", protocols: List
 
 if __name__ == "__main__":
     print("=" * 60)
-    print("🚀 Milestone 2: Protocol Ingestion for Arogya-Indic")
+    print("🚀 Milestone 2: Protocol Ingestion for PranRakshak")
     print("=" * 60)
 
     protocols = load_sample_protocols()

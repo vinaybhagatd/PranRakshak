@@ -1,6 +1,6 @@
 """test_expert_review.py
 
-Verification script for the Arogya-Indic Local Medical Expert Review module.
+Verification script for the PranRakshak Local Medical Expert Review module.
 
 STRICT RULES:
 - Only the Param2 Embedding model is used (via embedding_client.py).
@@ -420,7 +420,7 @@ def test_vernacular_languages():
 # Main: Run all tests
 # ------------------------------------------------------------
 if __name__ == "__main__":
-    print("\n🏥 Arogya-Indic: Local Medical Expert Review Verification Suite")
+    print("\n🏥 PranRakshak: Local Medical Expert Review Verification Suite")
     print("=" * 60)
 
     test_case_enqueue_and_priority()

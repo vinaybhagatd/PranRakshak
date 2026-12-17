@@ -1,7 +1,7 @@
 """
 safety_rules.py
 
-Deterministic vital-sign red-flag engine for Arogya-Indic.
+Deterministic vital-sign red-flag engine for PranRakshak.
 
 STRICT RULES (competition-mandated):
 - Runs BEFORE any vector search / LLM inference.

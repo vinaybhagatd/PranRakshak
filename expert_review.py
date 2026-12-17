@@ -1,6 +1,6 @@
 """expert_review.py
 
-Local Medical Expert Review module for Arogya-Indic.
+Local Medical Expert Review module for PranRakshak.
 
 STRICT COMPLIANCE RULES:
 - NO LLMs, NO generative models, NO secondary embedding models.
@@ -302,7 +302,7 @@ def get_expert_guidance(case_id: str) -> Optional[Dict]:
 # ------------------------------------------------------------
 from fastapi import FastAPI, HTTPException
 
-app = FastAPI(title="Arogya-Indic Expert Review API")
+app = FastAPI(title="PranRakshak Expert Review API")
 
 
 @app.get("/cases/pending")

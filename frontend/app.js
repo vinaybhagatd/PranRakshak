@@ -1,5 +1,5 @@
 /*
-   Arogya-Indic PWA - Main application logic
+   PranRakshak PWA - Main application logic
    Handles form submission, API calls, IndexedDB caching, and triage result rendering.
 */
 

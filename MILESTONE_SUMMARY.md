@@ -1,4 +1,4 @@
-## Arogya-Indic: Vernacular Rural Clinical Triage System - Milestone Summary
+## PranRakshak: Vernacular Rural Clinical Triage System - Milestone Summary
 
 ### ✅ Milestone 1: `docker-compose.yml`
 **File:** `C:\Users\LMTest\promotional\Vernacular Rural Clinical Triage System\docker-compose.yml`

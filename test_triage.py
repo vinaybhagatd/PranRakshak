@@ -1,7 +1,7 @@
 """
 test_triage.py
 
-Milestone 4: Automated cross-lingual test suite for Arogya-Indic triage system.
+Milestone 4: Automated cross-lingual test suite for PranRakshak triage system.
 
 This test suite verifies:
   1. Recall@3 >= 90% on correct Standard Treatment Guideline (STG) retrieval
@@ -527,7 +527,7 @@ def run_triage(test_case):
 def run_all_tests():
     """Run all 50 test cases and report results."""
     print("=" * 80)
-    print("🧪 Arogya-Indic Milestone 4: Cross-Lingual Test Suite")
+    print("🧪 PranRakshak Milestone 4: Cross-Lingual Test Suite")
     print("=" * 80)
 
     results = []

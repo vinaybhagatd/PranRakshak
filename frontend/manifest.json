@@ -1,6 +1,6 @@
 {
-    "name": "Arogya-Indic - Vernacular Clinical Triage",
-    "short_name": "Arogya-Indic",
+    "name": "PranRakshak - Vernacular Clinical Triage",
+    "short_name": "PranRakshak",
     "description": "Offline-first, data-sovereign clinical triage system for Indian PHCs and ASHA workers",
     "start_url": "./index.html?source=pwa",
     "display": "standalone",

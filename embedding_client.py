@@ -1,7 +1,7 @@
 """
 embedding_client.py
 
-Resilient Param 2 Embedding adapter for Arogya-Indic.
+Resilient Param 2 Embedding adapter for PranRakshak.
 
 STRICT RULES (competition-mandated):
 - ONLY bharatgen/Param2-Embedding-1.4B is used as the embedding model.

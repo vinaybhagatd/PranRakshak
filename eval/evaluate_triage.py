@@ -1,7 +1,7 @@
 """
 eval/evaluate_triage.py
 
-Automated benchmark script for Arogya-Indic triage system.
+Automated benchmark script for PranRakshak triage system.
 
 Runs 20–30 synthetic symptom queries across 4 languages (en, mr, hi, hinglish),
 including edge cases and ambiguous queries, and outputs:
@@ -278,7 +278,7 @@ def run_evaluation(test_cases: list) -> Dict[str, Any]:
 
 if __name__ == "__main__":
     print("=" * 70)
-    print("Arogya-Indic: Automated Triage Evaluation Suite")
+    print("PranRakshak: Automated Triage Evaluation Suite")
     print("=" * 70)
     print(f"Running {len(TEST_CASES)} synthetic test cases across 4 languages...")
     print()

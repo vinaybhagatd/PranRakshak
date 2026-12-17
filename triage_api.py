@@ -361,7 +361,7 @@ def translate_to_hindi(english_text: str, contraindications: List[str]) -> Optio
 
 
 app = FastAPI(
-    title="Arogya-Indic Vernacular Clinical Triage API",
+    title="PranRakshak Vernacular Clinical Triage API",
     description=(
         "Offline-first, data-sovereign clinical triage system for Indian PHCs and ASHA workers. "
         "Accepts vernacular symptom descriptions and retrieves verified Standard Treatment Guidelines "
@@ -374,7 +374,7 @@ app = FastAPI(
 
 @app.get("/", include_in_schema=False)
 async def root():
-    return {"message": "Arogya-Indic Triage API is running", "version": "0.1.0"}
+    return {"message": "PranRakshak Triage API is running", "version": "0.1.0"}
 
 
 @app.post("/triage", response_model=TriageOutput)

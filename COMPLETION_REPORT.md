@@ -1,4 +1,4 @@
-# Arogya-Indic: Milestone Completion Report
+# PranRakshak: Milestone Completion Report
 
 ## Project: Vernacular Rural Clinical Triage System (AROGYA-INDIC)
 ## Total Milestones: 4 | Status: ALL COMPLETE

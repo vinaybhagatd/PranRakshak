@@ -1,9 +1,9 @@
-# Arogya-Indic: Vernacular Rural Clinical Triage System
+# PranRakshak: Vernacular Rural Clinical Triage System
 
 ## Competition: BharatGen Embeddathon
 
 ### Project Overview
-Arogya-Indic is an **offline-first, data-sovereign** clinical triage system for Indian Primary Health Centres (PHCs) and ASHA workers. The system accepts patient symptom descriptions in regional Indian languages (Marathi, Hindi, Hinglish, Tamil, Bengali) and retrieves verified Standard Treatment Guidelines (STGs) using **BharatGen's `Param2-Embedding-1.4B`** model.
+PranRakshak is an **offline-first, data-sovereign** clinical triage system for Indian Primary Health Centres (PHCs) and ASHA workers. The system accepts patient symptom descriptions in regional Indian languages (Marathi, Hindi, Hinglish, Tamil, Bengali) and retrieves verified Standard Treatment Guidelines (STGs) using **BharatGen's `Param2-Embedding-1.4B`** model.
 
 The system combines deterministic red-flag vital checks with hybrid semantic (dense) + lexical (BM25) search to surface structured triage urgency levels, red-flag checks, and vernacular care instructions—all while maintaining strict DPDP Act compliance (no external PII leakage).
 
@@ -198,7 +198,7 @@ The automated benchmark (`eval/evaluate_triage.py`) runs 20 synthetic test cases
 
 The entire system uses **one AI model**: `bharatgen/Param2-Embedding-1.4B` deployed via `bharatgenai/vllm-openai-param2-embedding:v0.35.0`.
 
-**Single-Model Compliance Statement:** Arogya-INDIC adheres to the competition's one-model rule. **Param 2 Embedding** is the **only** AI model running at runtime. Zero LLMs, zero generative models, zero secondary embedding models, and zero cross-encoders/re-rankers are used. All clinical reasoning is performed by:
+**Single-Model Compliance Statement:** PranRakshak adheres to the competition's one-model rule. **Param 2 Embedding** is the **only** AI model running at runtime. Zero LLMs, zero generative models, zero secondary embedding models, and zero cross-encoders/re-rankers are used. All clinical reasoning is performed by:
 
 - **Deterministic Python logic** in `safety_rules.py` (vital-sign red flags, contraindication checks)
 - **Template-based rendering** in `triage_engine.py` (pre-built text templates, no AI text generation)
@@ -322,7 +322,7 @@ COLLECTION_NAME=vernacular_triage
 ## 7. Local Medical Expert Review
 
 ### Feature Overview
-Arogya-Indic includes a **Local Medical Expert Review** module that allows verified PHC Medical Officers and clinical specialists to:
+PranRakshak includes a **Local Medical Expert Review** module that allows verified PHC Medical Officers and clinical specialists to:
 - View queued patient triage records (symptoms, vitals, deterministic red-flag alerts, and matched STG protocols)
 - Confirm, override, or refine the triage urgency tier (`EMERGENCY_REFERRAL` | `URGENT_PHC_DOCTOR` | `PRIMARY_CARE_MANAGEMENT`) and matched `protocol_code`
 - Attach life-saving clinical recommendations, stabilization steps, contraindication warnings, and referral notes in clear vernacular/bilingual text
@@ -428,7 +428,7 @@ All review changes produce an immutable record:
 ## 📦 Repository Structure
 
 ```
-Arogya-Indic/
+PranRakshak/
 ├── .env.example                  # Configuration template (no secrets)
 ├── embedding_client.py           # Param2 embedding adapter
 ├── safety_rules.py               # Deterministic red-flag engine

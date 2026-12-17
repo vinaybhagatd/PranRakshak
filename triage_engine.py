@@ -1,7 +1,7 @@
 """
 triage_engine.py
 
-End-to-end triage pipeline for Arogya-Indic.
+End-to-end triage pipeline for PranRakshak.
 
 COMPETITION RULES STRICTLY FOLLOWED:
 - ONLY BharatGen Param2-Embedding model used (NO other LLMs, no generative AI).
@@ -573,7 +573,7 @@ def run_triage(
 
 if __name__ == "__main__":
     print("=" * 60)
-    print("Arogya-Indic Triage Engine (with Expert Review)")
+    print("PranRakshak Triage Engine (with Expert Review)")
     print("=" * 60)
     print("""
 This module is designed to be imported and used programmatically:

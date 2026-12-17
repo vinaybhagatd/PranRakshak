@@ -213,5 +213,38 @@
     "verified_urgency_tier": "EMERGENCY_REFERRAL",
     "verified_protocol_code": "STG-RES-01",
     "review_completed_at": "2026-12-17T13:44:37.320566+00:00"
+  },
+  {
+    "case_id": "pran-001",
+    "created_at": "2026-12-17T14:26:43.928074+00:00",
+    "patient_context": {
+      "vernacular_symptoms": "child with fever",
+      "age_years": 3,
+      "is_pregnant": false,
+      "spo2_percent": null,
+      "temperature_c": 39.0,
+      "respiratory_rate_bpm": 30,
+      "consciousness": "alert",
+      "pertinent_negatives": [],
+      "current_meds_or_otc": [],
+      "season": null,
+      "region": null
+    },
+    "system_triage": {
+      "urgency_tier": "YELLOW",
+      "red_flag": "None",
+      "matched_protocol_codes": [
+        "STG-PED-01"
+      ]
+    },
+    "confidence_score": 0.8,
+    "review_status": "OVERRIDDEN_URGENT",
+    "reviewer_id": "DR-PR",
+    "reviewer_name": "Dr. Test",
+    "reviewer_qualification": "MBBS",
+    "reviewer_facility": "Test PHC",
+    "verified_urgency_tier": "URGENT_PHC_DOCTOR",
+    "verified_protocol_code": "STG-PED-01",
+    "review_completed_at": "2026-12-17T14:26:43.959470+00:00"
   }
 ]

@@ -5,7 +5,7 @@ import json
 BASE = "http://localhost:8000"
 
 print("=" * 60)
-print("🧪 Arogya-Indic Local Triage Test")
+print("🧪 PranRakshak Local Triage Test")
 print("=" * 60)
 
 # Test 1: Red flag - SpO2 < 92%

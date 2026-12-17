@@ -19,5 +19,22 @@
     "consent_to_index": true,
     "created_at": "2026-12-17T13:44:37.320674+00:00",
     "embedded_vec_dim": 512
+  },
+  {
+    "review_id": "ae985d10-c538-45b2-ad4c-bc41b0a914b8",
+    "case_id": "pran-001",
+    "reviewer_id": "DR-PR",
+    "reviewer_name": "Dr. Test",
+    "reviewer_qualification": "MBBS",
+    "reviewer_facility": "Test PHC",
+    "verified_urgency_tier": "URGENT_PHC_DOCTOR",
+    "verified_protocol_code": "STG-PED-01",
+    "life_saving_recommendations": [
+      "Test recommendation"
+    ],
+    "contraindication_alerts": [],
+    "referral_facility_note": "Test referral",
+    "consent_to_index": false,
+    "created_at": "2026-12-17T14:26:43.959556+00:00"
   }
 ]

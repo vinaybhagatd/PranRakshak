@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyw
+*.pyd
+.Python
+
+# Environment variables
+.env
+
+# Log files
+server.log
+eval_output.txt
+
+# Frontend logs
+frontend/*.log
+
+# Test output
+test_output*.txt
+test_results.txt
+
+# Database
+*.db
+*.sqlite
+
+# OS generated
+.DS_Store
+Thumbs.db
