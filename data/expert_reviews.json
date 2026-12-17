@@ -1,0 +1,23 @@
+[
+  {
+    "review_id": "39f7961c-f156-4961-b427-a6bdbfe11abd",
+    "case_id": "demo-001",
+    "reviewer_id": "DR-SMITH",
+    "reviewer_name": "Dr. Smith",
+    "reviewer_qualification": "MBBS, MD",
+    "reviewer_facility": "PHC Vartak Nagar",
+    "verified_urgency_tier": "EMERGENCY_REFERRAL",
+    "verified_protocol_code": "STG-RES-01",
+    "life_saving_recommendations": [
+      "Immediate oxygen therapy",
+      "IV fluid resuscitation"
+    ],
+    "contraindication_alerts": [
+      "Do NOT give ibuprofen - risk of hemorrhage"
+    ],
+    "referral_facility_note": "District Hospital casualty - oxygen required",
+    "consent_to_index": true,
+    "created_at": "2026-12-17T13:44:37.320674+00:00",
+    "embedded_vec_dim": 512
+  }
+]

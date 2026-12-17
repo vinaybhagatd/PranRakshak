@@ -1,0 +1,7 @@
+INFO:     Started server process [1416]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+ΓÜá∩╕Å Qdrant not reachable (collection will be created later): [WinError 10061] No connection could be made because the target machine actively refused it
+INFO:     127.0.0.1:57511 - "POST /triage HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57506 - "POST /v1/embeddings HTTP/1.1" 404 Not Found

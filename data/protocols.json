@@ -1,0 +1,159 @@
+{
+  "protocols": [
+    {
+      "protocol_code": "STG-RES-01",
+      "condition": "Severe Febrile Disease - Malaria (Adult)",
+      "urgency_tier": "EMERGENCY_REFERRAL",
+      "age_group": "adult",
+      "pregnancy_relevant": false,
+      "seasonal_tags": ["monsoon"],
+      "red_flags": ["SpO2 < 92%", "convulsions", "unconsciousness", "renal failure"],
+      "action_steps": [
+        "Immediate referral to District Hospital",
+        "Initiate Artesunate therapy (artemisinin-based combination)",
+        "Do NOT give chloroquine without confirmed RDT/microscopy",
+        "Continuous monitoring of vital signs"
+      ],
+      "do_not_do": ["Do NOT give anti-malarials without travel history confirmation"],
+      "source_attribution": "ICMR-National Malaria Control Programme, 2024",
+      "lab_inputs": ["malaria_RDT", "blood_smear_microscopy"],
+      "seasonal_boost": {"monsoon": 1.3}
+    },
+    {
+      "protocol_code": "STG-PED-01",
+      "condition": "Pneumonia - Severe Child (2 months - 5 years)",
+      "urgency_tier": "URGENT_PHC_DOCTOR",
+      "age_group": "child",
+      "pregnancy_relevant": false,
+      "seasonal_tags": ["winter", "monsoon"],
+      "red_flags": ["spO2 < 92%", "chest_in_drawing", "lethargy", "dehydration"],
+      "action_steps": [
+        "Count respiratory rate; if > 40/min (child) = Severe Pneumonia",
+        "Amoxicillin 45 mg/kg/dose divided q12h for 5 days",
+        "Refer urgently if chest in-drawing or stridor",
+        "ORS if dehydrated, advise continued feeding"
+      ],
+      "do_not_do": ["Do NOT give cough suppressants for pneumonia"],
+      "source_attribution": "WHO-ICCM Guidelines, 2019; adapted for Indian PHC context",
+      "lab_inputs": ["respiratory_rate_count", "chest_xray_if_available"],
+      "seasonal_boost": {"winter": 1.2, "monsoon": 1.1}
+    },
+    {
+      "protocol_code": "STG-PED-02",
+      "condition": "Acute Gastroenteritis with Dehydration",
+      "urgency_tier": "PRIMARY_CARE_MANAGEMENT",
+      "age_group": "child",
+      "pregnancy_relevant": false,
+      "seasonal_tags": ["monsoon"],
+      "red_flags": ["sunken_eyes", "skin_tenting", "lethargic", "sipping only"],
+      "action_steps": [
+        "Assess dehydration using IMNCI charts",
+        " ORS: 75 ml/kg over 4 hours for severe, 50 ml/kg over 4 hours for some dehydration",
+        "Continue feeding, avoid fastings",
+        "Refer if no improvement after 4 hours of ORS"
+      ],
+      "do_not_do": ["Do NOT give anti-emetics without assessing dehydration first"],
+      "source_attribution": "IMNCI Guidelines, 2023; adapted for Indian ASHA workers",
+      "lab_inputs": ["dehydration_assessment_ImnciChart"],
+      "seasonal_boost": {"monsoon": 1.4}
+    },
+    {
+      "protocol_code": "STG-MAT-01",
+      "condition": "ANC First Trimester Check-up",
+      "urgency_tier": "PRIMARY_CARE_MANAGEMENT",
+      "age_group": "pregnant",
+      "pregnancy_relevant": true,
+      "seasonal_tags": [],
+      "red_flags": ["vaginal_bleeding", "severe_abdominal_pain", "hyperpyrexia > 39°C"],
+      "action_steps": [
+        "Iron Folic Acid tablet 1 tablet daily",
+        "Tetanus toxoid injection: 0.5 ml IM at 0, 4 weeks if not previously vaccinated",
+        "Albendazole after 1st trimester",
+        "Counsel on nutrition and rest"
+      ],
+      "do_not_do": ["Do NOT give Iron supplements if Hb < 7 g/dl (refer for transfusion)"],
+      "source_attribution": "NHM-RCH Guidelines, 2024; ICMR-Nutrition Guidelines",
+      "lab_inputs": ["Hb_estimate", "clinical_assessment"],
+      "seasonal_boost": {}
+    },
+    {
+      "protocol_code": "STG-MAT-02",
+      "condition": "Post-Partum Hemorrhage (PPH) - First 2 Hours",
+      "urgency_tier": "EMERGENCY_REFERRAL",
+      "age_group": "postpartum",
+      "pregnancy_relevant": true,
+      "seasonal_tags": [],
+      "red_flags": ["blood_loss > 500ml in 2hr", "clots > 2.5cm", "hypotension"],
+      "action_steps": [
+        "Fundal massage (firm, circular motion)",
+        "Oxytocin 10 IU slow IV / IM",
+        "Refer immediately to facility with blood bank",
+        "Place mother in Shock Position (feet elevated 30 degrees)"
+      ],
+      "do_not_do": ["Do NOT administer Ergometrine if hypertension present"],
+      "source_attribution": "NHM-PPH Guidelines, 2022; FIGO Postpartum Hemorrhage Guidelines",
+      "lab_inputs": ["estimated blood loss", "Hb post-delivery"],
+      "seasonal_boost": {}
+    },
+    {
+      "protocol_code": "STG-ENT-01",
+      "condition": "Acute Dysentery with Dehydration",
+      "urgency_tier": "URGENT_PHC_DOCTOR",
+      "age_group": "adult",
+      "pregnancy_relevant": false,
+      "seasonal_tags": ["monsoon"],
+      "red_flags": ["blood_in_stool", "fever > 39°C for > 3 days", "signs of shock"],
+      "action_steps": [
+        "Oral Rehydration Solution (ORS) - frequent small sips",
+        "Zinc supplementation: 20 mg elemental zinc once daily for 10 days",
+        "Antibiotic if dysentery suspected (if blood in stool + fever > 39°C for > 3 days)",
+        "Refer if no improvement after 2 days of ORS"
+      ],
+      "do_not_do": ["Do NOT give antibiotics empirically without dysentery signs"],
+      "source_attribution": "ICMR-Gastroenteritis Guidelines, 2023; NHM Essential Health Services",
+      "lab_inputs": ["stool_examination_if_available"],
+      "seasonal_boost": {"monsoon": 1.2}
+    },
+    {
+      "protocol_code": "STG-RES-02",
+      "condition": "Dengue Fever with Warning Signs",
+      "urgency_tier": "URGENT_PHC_DOCTOR",
+      "age_group": "adult",
+      "pregnancy_relevant": true,
+      "seasonal_tags": ["monsoon"],
+      "red_flags": ["abdominal_pain", "persistent_vomiting", "spO2 < 95%", "mucosal_bleeding", "liver_enlargement"],
+      "action_steps": [
+        "Admit for close monitoring (minimum 24 hours)",
+        "Maintain fluid balance (crystalloid 5-10 ml/kg/hour)",
+        "Monitor platelet count every 4-6 hours",
+        "Blood transfusion if platelets < 20,000 or active bleeding",
+        "Antipyretics: Paracetamol only; NO ibuprofen/NSAIDs"
+      ],
+      "do_not_do": ["Do NOT give ibuprofen/NSAIDs - risk of hemorrhage"],
+      "source_attribution": "ICMR-Dengue Management Guidelines, 2023; WHO Dengue Guidelines",
+      "lab_inputs": ["NS1_antigen_capture", "IgM_capture_ELISA", "platelet_count", "Hct"],
+      "seasonal_boost": {"monsoon": 1.5}
+    },
+    {
+      "protocol_code": "STG-TB-01",
+      "condition": "Pulmonary Tuberculosis - New Case",
+      "urgency_tier": "PRIMARY_CARE_MANAGEMENT",
+      "age_group": "adult",
+      "pregnancy_relevant": true,
+      "seasonal_tags": ["winter"],
+      "red_flags": ["haemoptysis", "weight_loss > 5kg in 2 months", "night_sweats > 2 weeks",
+                   "fever > 2 weeks", "spO2 < 95% on exertion"],
+      "action_steps": [
+        "Start First-Line Anti-TB Drugs (Rifampicin + Isoniazid + Pyrazinamide + Ethambutol)",
+        "Directly Observed Treatment Short-course (DOTS) - observed daily or thrice weekly",
+        "Sputum microscopy at baseline and end of treatment",
+        "6 months treatment continuation phase",
+        "Pregnant TB patients: consult obstetrician; Isoniazid is safe; Pyridoxine supplementation"
+      ],
+      "do_not_do": ["Do NOT stop medications early without specialist advice"],
+      "source_attribution": "RNTCP-National TB Programme, 2024; WHO End TB Strategy",
+      "lab_inputs": ["sputum_microscopy", "CBNAAT/TrueNat", "chest_xray"],
+      "seasonal_boost": {"winter": 1.1}
+    }
+  ]
+}

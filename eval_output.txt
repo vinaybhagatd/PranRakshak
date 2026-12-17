@@ -1,0 +1,115 @@
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4099.36
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4119.57
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4083.15
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4092.56
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4109.01
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4052.67
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4067.68
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4106.40
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4078.42
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4060.21
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4108.59
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED CALL] model=bharatgen/Param2-Embedding-1.4B status=404 latency_ms=8103.32
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=404 Client Error: Not Found for url: http://localhost:8000/v1/embeddings
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4108.95
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus latency_ms=4073.14
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus
+[EMBED ERROR] model=bharatgen/Param2-Embedding-1.4B error=HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /v1/embeddings (Caus

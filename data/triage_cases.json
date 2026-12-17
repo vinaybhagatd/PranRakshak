@@ -1,0 +1,217 @@
+[
+  {
+    "case_id": "f794a309-565c-4ac5-b5ec-6693fce9309a",
+    "created_at": "2026-12-17T13:21:41.069719+00:00",
+    "patient_context": {
+      "vernacular_symptoms": "2 mahineCHi gali 12 monthANCHi bala fever lahad aahe",
+      "age_years": 1,
+      "is_pregnant": false,
+      "spo2_percent": null,
+      "temperature_c": 38.5,
+      "respiratory_rate_bpm": 40,
+      "consciousness": "alert",
+      "pertinent_negatives": [],
+      "current_meds_or_otc": [],
+      "season": null,
+      "region": null
+    },
+    "system_triage": {
+      "urgency_tier": "PRIMARY_CARE_MANAGEMENT",
+      "red_flag": "No red flags identified",
+      "matched_protocol_codes": [
+        "UNKNOWN-001"
+      ]
+    },
+    "confidence_score": 0.0,
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "case_id": "7833d7a3-6b2f-469c-b01a-a0cee204cb4b",
+    "created_at": "2026-12-17T13:22:17.933710+00:00",
+    "patient_context": {
+      "vernacular_symptoms": "2 saal ki bachchi ko 3 din se khansi aur fever hai",
+      "age_years": 2,
+      "is_pregnant": false,
+      "spo2_percent": null,
+      "temperature_c": 38.5,
+      "respiratory_rate_bpm": 40,
+      "consciousness": "alert",
+      "pertinent_negatives": [],
+      "current_meds_or_otc": [],
+      "season": null,
+      "region": null
+    },
+    "system_triage": {
+      "urgency_tier": "PRIMARY_CARE_MANAGEMENT",
+      "red_flag": "No red flags identified",
+      "matched_protocol_codes": [
+        "UNKNOWN-001"
+      ]
+    },
+    "confidence_score": 0.0,
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "case_id": "09857de4-8223-4bbf-87a8-088b5406b63b",
+    "created_at": "2026-12-17T13:22:54.822339+00:00",
+    "patient_context": {
+      "vernacular_symptoms": "baby 6 mahine se fever or breathing problem, mother worried",
+      "age_years": 6,
+      "is_pregnant": false,
+      "spo2_percent": null,
+      "temperature_c": 39.0,
+      "respiratory_rate_bpm": 35,
+      "consciousness": "alert",
+      "pertinent_negatives": [],
+      "current_meds_or_otc": [],
+      "season": null,
+      "region": null
+    },
+    "system_triage": {
+      "urgency_tier": "PRIMARY_CARE_MANAGEMENT",
+      "red_flag": "No red flags identified",
+      "matched_protocol_codes": [
+        "UNKNOWN-001"
+      ]
+    },
+    "confidence_score": 0.0,
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "case_id": "9cbe4bdd-8803-4e60-8ba5-78f2ed39af9e",
+    "created_at": "2026-12-17T13:33:55.359188+00:00",
+    "patient_context": {
+      "vernacular_symptoms": "child 2 years old with cough 3 days, difficulty breathing, RR 45/min",
+      "age_years": 2,
+      "is_pregnant": false,
+      "spo2_percent": 97.0,
+      "temperature_c": 38.5,
+      "respiratory_rate_bpm": 45,
+      "consciousness": "alert",
+      "pertinent_negatives": [],
+      "current_meds_or_otc": [],
+      "season": null,
+      "region": null
+    },
+    "system_triage": {
+      "urgency_tier": "URGENT_PHC_DOCTOR",
+      "red_flag": "Fast RR 45/min for child 1-5yr",
+      "matched_protocol_codes": [
+        "URGENT_PHC_DOCTOR"
+      ]
+    },
+    "confidence_score": 1.0,
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "case_id": "aeedbf55-5fc4-4128-a8e6-8764eff39df3",
+    "created_at": "2026-12-17T13:33:55.360177+00:00",
+    "patient_context": {
+      "vernacular_symptoms": "infant under 1 month with fever and convulsions",
+      "age_years": 0.08,
+      "is_pregnant": false,
+      "spo2_percent": 96.0,
+      "temperature_c": 39.0,
+      "respiratory_rate_bpm": 55,
+      "consciousness": "lethargic",
+      "pertinent_negatives": [],
+      "current_meds_or_otc": [],
+      "season": null,
+      "region": null
+    },
+    "system_triage": {
+      "urgency_tier": "URGENT_PHC_DOCTOR",
+      "red_flag": "Fast RR 55/min for infant < 1yr",
+      "matched_protocol_codes": [
+        "URGENT_PHC_DOCTOR"
+      ]
+    },
+    "confidence_score": 1.0,
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "case_id": "8b137929-7795-42b8-ae98-55213024994f",
+    "created_at": "2026-12-17T13:36:22.583122+00:00",
+    "patient_context": {
+      "vernacular_symptoms": "patient with high fever 103F, body pain, behind eye pain, day 3 of illness, abdominal pain",
+      "age_years": 35,
+      "is_pregnant": false,
+      "spo2_percent": 96.0,
+      "temperature_c": 40.0,
+      "respiratory_rate_bpm": 20,
+      "consciousness": "alert",
+      "pertinent_negatives": [],
+      "current_meds_or_otc": [],
+      "season": null,
+      "region": null
+    },
+    "system_triage": {
+      "urgency_tier": "URGENT_PHC_DOCTOR",
+      "red_flag": "High fever 40.0°C",
+      "matched_protocol_codes": [
+        "URGENT_PHC_DOCTOR"
+      ]
+    },
+    "confidence_score": 1.0,
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "case_id": "a37b3be3-b21e-4ded-b318-e6a1729bc485",
+    "created_at": "2026-12-17T13:40:44.361058+00:00",
+    "patient_context": {
+      "vernacular_symptoms": "aunty 60 saal ki, breathing problem shuru, SpO2 dikhau to 92 se niche aa raha",
+      "age_years": 60,
+      "is_pregnant": false,
+      "spo2_percent": 88.0,
+      "temperature_c": 37.0,
+      "respiratory_rate_bpm": 28,
+      "consciousness": "alert",
+      "pertinent_negatives": [],
+      "current_meds_or_otc": [],
+      "season": null,
+      "region": null
+    },
+    "system_triage": {
+      "urgency_tier": "EMERGENCY_REFERRAL",
+      "red_flag": "SpO2 88.0% < 92%",
+      "matched_protocol_codes": [
+        "EMERGENCY_REFERRAL"
+      ]
+    },
+    "confidence_score": 1.0,
+    "review_status": "PENDING_REVIEW"
+  },
+  {
+    "case_id": "demo-001",
+    "created_at": "2026-12-17T13:44:37.294756+00:00",
+    "patient_context": {
+      "vernacular_symptoms": "child with cough fever",
+      "age_years": 3,
+      "is_pregnant": false,
+      "spo2_percent": null,
+      "temperature_c": 39.0,
+      "respiratory_rate_bpm": 30,
+      "consciousness": "alert",
+      "pertinent_negatives": [],
+      "current_meds_or_otc": [],
+      "season": null,
+      "region": null
+    },
+    "system_triage": {
+      "urgency_tier": "YELLOW",
+      "red_flag": "RR elevated",
+      "matched_protocol_codes": [
+        "STG-PED-01"
+      ]
+    },
+    "confidence_score": 0.75,
+    "review_status": "OVERRIDDEN_URGENT",
+    "reviewer_id": "DR-SMITH",
+    "reviewer_name": "Dr. Smith",
+    "reviewer_qualification": "MBBS, MD",
+    "reviewer_facility": "PHC Vartak Nagar",
+    "verified_urgency_tier": "EMERGENCY_REFERRAL",
+    "verified_protocol_code": "STG-RES-01",
+    "review_completed_at": "2026-12-17T13:44:37.320566+00:00"
+  }
+]
